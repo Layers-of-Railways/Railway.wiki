@@ -1,28 +1,25 @@
-# Welcome to the Railway wiki
+# Welcome to the Steam 'n' Rails wiki
 
-Create Steam 'n' Rails is an addon mod for Create that aims to extend Create's train and steam systems. Current features include custom tracks, semaphores, and conductors.
-
+Create Steam 'n' Rails is an addon mod for Create that aims to extend Create's train and steam systems.<br> Current features include custom tracks, semaphores, and conductors.<br>
 <kbd>[Modrinth](https://modrinth.com/mod/create-steam-n-rails)</kbd>
 <kbd>[CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-steam-n-rails)</kbd>
 <kbd>[Discord](https://discord.gg/md78MGbEfK)</kbd>
 
-## Table of Contents
-
-1. [Versions](#versions)
-<!-- 2. [Features](#features) -->
+> [!Warning]
+> This wiki is still being worked on, information may be incomplete
 
 ## Versions
 
-| Create Version   | Latest Steam 'n' Rails Version | Minecraft Version | Mod Loader                  |
-| ---------------- | ------------------------------ | ----------------- | --------------------------- |
-| <0.5.0           | -                              | -                 | -                           |
-| 0.5.0.x          | 1.2.6                          | 1.18.2, 1.19.2    | Forge/Fabric                |
-| 0.5.1.a, 0.5.1.b | 1.4.3                          | 1.18.2, 1.19.2    | Forge/Fabric                |
-| 0.5.1.c          | 1.4.4                          | 1.18.2            | Forge/Fabric                |
-| ≥0.5.1.c\*       | 1.5.1                          | 1.19.2, 1.20.1    | Forge/Fabric/Quilt/NeoForge |
-| 0.5.1.e          | 1.5.2                          | 1.20.1            | Forge/NeoForge              |
+| Create Version   | Steam 'n' Rails Version | Minecraft Version | Mod Loader                  |
+| ---------------- | ----------------------- | ----------------- | --------------------------- |
+| <0.5.0           | -                       | -                 | -                           |
+| 0.5.0.x          | 1.2.6                   | 1.18.2, 1.19.2    | Forge/Fabric                |
+| 0.5.1.a, 0.5.1.b | 1.4.3                   | 1.18.2, 1.19.2    | Forge/Fabric                |
+| 0.5.1.c          | 1.4.4                   | 1.18.2            | Forge/Fabric                |
+| ≥0.5.1.c\*       | 1.5.1                   | 1.19.2, 1.20.1    | Forge/Fabric/Quilt/NeoForge |
+| 0.5.1.e          | 1.5.2                   | 1.20.1            | Forge/NeoForge              |
 
-\*excluding Create 0.5.1.e in minecraft 1.20.1 on Forge and NeoForge
+_\*excluding Create 0.5.1.e in minecraft 1.20.1 on Forge and NeoForge_
 
 <!-- ## Features
 
@@ -45,4 +42,6 @@ Create Steam 'n' Rails is an addon mod for Create that aims to extend Create's t
 
 1. [Conductor]()
 2. [Minecart With Workbench]()
-3. [Minecart With Jukebox]() -->
+3. [Minecart With Jukebox]()
+
+### Other -->
