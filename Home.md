@@ -27,23 +27,23 @@ Create: Steam 'n' Rails is an addon mod for Create that aims to extend Create's 
 
 ### Blocks
 
-1. [Semaphore](/features/blocks/Semaphore.md)
-2. [Train Coupler](/features/blocks/Train_Coupler.md)
-3. [Track Switches]()
-4. [Smokestacks]()
-5. [Tracks]()
-6. [Vent Block]()
+1. [Semaphore](/features/blocks/Semaphore.md)*
+2. [Train Coupler](/features/blocks/Train_Coupler.md)*
+3. [Track Switches]()*
+4. [Smokestacks]()*
+5. [Tracks]()*
+6. [Vent Block]()*
 
 ### Items
 
-1. [Conductor Caps]()
-2. [Conductor Whistle]()
-3. [Remote Lens]()
+1. [Conductor Caps]()*
+2. [Conductor Whistle]()*
+3. [Remote Lens]()*
 
 ### Entities
 
-1. [Conductor]()
-2. [Minecart With Workbench]()
-3. [Minecart With Jukebox]()
+1. [Conductor]()*
+2. [Minecart With Workbench]()*
+3. [Minecart With Jukebox]()*
 
 ### Other -->
