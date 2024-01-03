@@ -1,5 +1,5 @@
-# **Track Switches**
-Block used for more realistic train infrastructure. Supports up to 3 track branches.
+
+Blocks used for more realistic train infrastructure. Supports up to 3 track branches.
 ### **Andesite Switch** 
 ![Andesite Switch](https://github.com/StarFluxie/Images-archive/assets/140427286/1f34cbac-beee-4c54-bb6f-847ed013da76)
 
