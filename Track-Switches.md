@@ -1,6 +1,6 @@
 
 Blocks used for more realistic train infrastructure. Supports up to three track branches.
-## Placing the switch
+### Placing the switch
 
 https://github.com/StarFluxie/Images-archive/assets/140427286/7323f65f-ec69-453c-8496-d872f83c2413
 
