@@ -6,7 +6,7 @@ Adding a custom type is quite simple - just set up a basic datapack (more inform
 | Key          | Value Type   | Default Value | Description                                                                                                                                                                     |
 |--------------|--------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `fluids`     | string array | N/A           | Each string represents the namespaced identifier of an fluid that will have this type applied to it.                                                                            |
-| `fuel_ticks` | integer      | `50`          | The amount of ticks of fuel time this the fluids above add to the timer, based on one tenth of a bucket, 100mb = 50 ticks by default (50 ticks is the default for lava buckets) |
+| `fuel_ticks` | integer      | `40`          | The amount of ticks of fuel time this the fluids above add to the timer, based on one tenth of a bucket, 100mb = 40 ticks by default (for context: 50 ticks is the default for lava buckets) |
 
 ## Other Information
 
