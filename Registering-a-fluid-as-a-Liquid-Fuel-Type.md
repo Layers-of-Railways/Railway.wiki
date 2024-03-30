@@ -24,7 +24,7 @@ Custom types will always override builtin types (types added through code) but b
     "createaddition:bioethanol",
     "garnished:peanut_oil"
   ],
-  "fuel_ticks": 10,
+  "fuel_ticks": 10
 }
 ```
 
@@ -34,6 +34,6 @@ Custom types will always override builtin types (types added through code) but b
   "items": [
     "mekanism:steam"
   ],
-  "fuel_ticks": 20,
+  "fuel_ticks": 20
 }
 ```
