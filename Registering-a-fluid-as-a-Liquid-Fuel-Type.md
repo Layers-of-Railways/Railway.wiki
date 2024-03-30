@@ -20,7 +20,7 @@ Custom types will always override builtin types (types added through code) but b
 `data/example/railways_liquid_fuel/biofuel.json`
 ```json
 {
-  "items": [
+  "fluids": [
     "createaddition:bioethanol",
     "garnished:peanut_oil"
   ],
@@ -31,7 +31,7 @@ Custom types will always override builtin types (types added through code) but b
 `data/example/railways_liquid_fuel/steam.json`
 ```json
 {
-  "items": [
+  "fluids": [
     "mekanism:steam"
   ],
   "fuel_ticks": 20
