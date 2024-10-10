@@ -21,6 +21,7 @@ Create: Steam 'n' Rails is an addon mod for Create that aims to extend Create's 
 | 0.5.1.e           | 1.5.2                   | 1.20.1            | Forge/NeoForge              |
 | 0.5.1.f           | 1.6.4                   | 1.19.2, 1.20.1    | Forge/Fabric/Quilt/NeoForge |
 | 0.5.1.h           | 1.6.5                   | 1.19.2, 1.20.1    | Forge/NeoForge |
+| 0.5.1.i           | 1.6.6                   | 1.19.2, 1.20.1    | Forge/NeoForge |
 
 \*excluding Create 0.5.1.e in minecraft 1.20.1 on Forge and NeoForge
 
