@@ -1,5 +1,9 @@
+> [!IMPORTANT]
+> We've seen a lot of bug reports about users' datapacks not working. So far, every single one has been caused by incorrect structure.  
+> Make sure that to use <code>data/**mydatapack**/railways_liquid_fuel/...</code> instead of `data/railways_liquid_fuel/...`
+
 ## How to add a new type
-Adding a custom type is quite simple - just set up a basic datapack (more information [here](https://minecraft.wiki/w/Data_pack)) and add some files under the `data/[namespace]/railways_liquid_fuel` directory. Files must end in `.json` but can be located in any sub-directory, as long as the full path does not violate Minecraft's ResourceLocation path check. The full specification for these JSON files can be found in the table below.
+Adding a custom type is quite simple - just set up a basic datapack (more information [here](https://minecraft.wiki/w/Data_pack)) and add some files under the <code>data/&#8288;**&lt;namespace&gt;**/&#8288;railways_liquid_fuel</code> directory. Files must end in `.json` but can be located in any sub-directory, as long as the full path does not violate Minecraft's ResourceLocation path check. The full specification for these JSON files can be found in the table below.
 
 ## JSON Specification
 
